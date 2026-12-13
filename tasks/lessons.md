@@ -67,7 +67,7 @@
 
 ### X の連絡先はユーザーが指定した現行ハンドルに揃える
 - **発生**: サイトと README に旧ハンドル `@Ryo_Ohshima_` が残っており、ユーザーから `@ryoohshima_` と訂正された。
-- **再発防止**: X の現行連絡先は `https://x.com/ryoohshima_`。変更時は表示箇所と README を検索して揃える。
+- **再発防止**: X の現行連絡先は `https://x.com/shyrooh_`。変更時は表示箇所と README を検索して揃える。
 
 ### タイピング表示の幅は実際の文字幅に合わせる
 - **発生**: ヒーローの `FE ENGINEER` が、文字間隔を含まない固定幅 `12ch` によって途中で切れていた。
@@ -76,3 +76,7 @@
 ### LinkedIn の連絡先はユーザー指定の現行プロフィールに揃える
 - **発生**: サイトと README に旧プロフィールの URL が残っていた。
 - **再発防止**: LinkedIn は `https://www.linkedin.com/in/ryo-ohshima-71b3a5454?trk=contact-info` を使用し、サイトと README を揃える。
+
+### GitHub と X の連絡先変更をサイトと README に反映する
+- **発生**: ユーザーから GitHub を `https://github.com/shyrooh`、X を `https://x.com/shyrooh_` に変更する指示を受けた。
+- **再発防止**: プロフィールのリンクと表示名はこの指定に揃える。プロジェクトのリポジトリ URL はプロフィールと区別し、一括置換しない。
